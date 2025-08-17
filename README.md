@@ -31,3 +31,13 @@ Criar uma calculadora capaz de realizar operações matemáticas simples: soma, 
 ## 📚 Fonte de Inspiração
 Baseado em exemplos de código aberto disponíveis no GitHub:  
 [https://github.com/topics/calculator](https://github.com/topics/calculator)
+
+##📖 O que aprendi com esse projeto
+
+Como estruturar um projeto simples utilizando HTML, CSS e JavaScript.
+
+A importância de separar a parte visual (HTML/CSS) da lógica (JavaScript).
+
+Primeiros passos no uso do Git e GitHub para versionar código e publicar projetos.
+
+Como documentar um repositório usando o arquivo README.md.
