@@ -32,7 +32,7 @@ Criar uma calculadora capaz de realizar operações matemáticas simples: soma, 
 Baseado em exemplos de código aberto disponíveis no GitHub:  
 [https://github.com/topics/calculator](https://github.com/topics/calculator)
 
-##📖 O que aprendi com esse projeto
+📖 O que aprendi com esse projeto
 
 Como estruturar um projeto simples utilizando HTML, CSS e JavaScript.
 
